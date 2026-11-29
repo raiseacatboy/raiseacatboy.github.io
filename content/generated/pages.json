@@ -185,7 +185,11 @@
     "relatedSlugs": [
       "rarities",
       "mutations",
-      "thanksgiving-event"
+      "thanksgiving-event",
+      "shard",
+      "snowflake",
+      "use-instant-hatch",
+      "cat-boy"
     ],
     "lastReviewed": "2026-11-06",
     "sources": [
@@ -1007,7 +1011,11 @@
     "screenshots": [],
     "relatedSlugs": [
       "eggs",
-      "rarities"
+      "rarities",
+      "shard",
+      "snowflake",
+      "use-instant-hatch",
+      "cat-boy"
     ],
     "lastReviewed": "2026-11-09",
     "sources": [
@@ -1277,7 +1285,11 @@
         "answer": "The directory uses November 4–6 captures. The November 14 Maid 2.0 product descriptions confirm a seven-character pool and direct players to the shop for details."
       }
     ],
-    "lastReviewed": "2026-11-17"
+    "lastReviewed": "2026-11-17",
+    "relatedSlugs": [
+      "shard",
+      "snowflake"
+    ]
   },
   {
     "enabled": true,
@@ -1300,13 +1312,37 @@
         "intro": "The November 14 Big Update is the latest detailed announcement in these official sources. Roblox also records an experience update on November 17 at 04:29 UTC. That record supplies a timestamp only.",
         "table": {
           "caption": "November updates at a glance · 2026 UTC",
-          "columns": ["Date and record", "What Roblox shows", "Where to check"],
+          "columns": [
+            "Date and record",
+            "What Roblox shows",
+            "Where to check"
+          ],
           "rows": [
-            ["Nov 14 · Big Update announcement", "New zones, café improvements and a pack with more Catboys.", "Official event page"],
-            ["Nov 14 · Maid 2.0 Egg products", "Packs of 1, 3 and 10 eggs, each with a seven-Catboy pool and 30-second hatch.", "Current Shop entry"],
-            ["Nov 14 · Café and bond products", "Seven treadmill listings, Royal Parfaits and Bond Rush.", "Current Shop listings"],
-            ["Nov 15 · Item-drop event", "Scheduled through Nov 16 at 22:25 UTC. The event window has ended.", "Roblox event records"],
-            ["Nov 17 · Experience record", "Updated at 04:29 UTC. The record supplies no list of changes.", "Roblox experience record"]
+            [
+              "Nov 14 · Big Update announcement",
+              "New zones, café improvements and a pack with more Catboys.",
+              "Official event page"
+            ],
+            [
+              "Nov 14 · Maid 2.0 Egg products",
+              "Packs of 1, 3 and 10 eggs, each with a seven-Catboy pool and 30-second hatch.",
+              "Current Shop entry"
+            ],
+            [
+              "Nov 14 · Café and bond products",
+              "Seven treadmill listings, Royal Parfaits and Bond Rush.",
+              "Current Shop listings"
+            ],
+            [
+              "Nov 15 · Item-drop event",
+              "Scheduled through Nov 16 at 22:25 UTC. The event window has ended.",
+              "Roblox event records"
+            ],
+            [
+              "Nov 17 · Experience record",
+              "Updated at 04:29 UTC. The record supplies no list of changes.",
+              "Roblox experience record"
+            ]
           ]
         },
         "externalLinks": [
@@ -1643,7 +1679,10 @@
         "answer": "No. Catboys are collected characters; this page covers equipment, care products and shop shortcuts. Some shop entries supply eggs or characters, so read the description for the particular offer."
       }
     ],
-    "lastReviewed": "2026-11-26"
+    "lastReviewed": "2026-11-26",
+    "relatedSlugs": [
+      "use-instant-hatch"
+    ]
   },
   {
     "enabled": true,
@@ -1811,6 +1850,394 @@
         "answer": "The seven café treadmill listings describe more Speed per step without publishing individual rates. Check the current equipment offer rather than assigning a multiplier from its name."
       }
     ],
-    "lastReviewed": "2026-11-26"
+    "lastReviewed": "2026-11-26",
+    "relatedSlugs": [
+      "cat-boy"
+    ]
+  },
+  {
+    "enabled": true,
+    "slug": "shard",
+    "pageType": "guide",
+    "navLabel": "Shard",
+    "title": "Raise A Catboy Shards Guide (2026) – How It Works & Tips",
+    "description": "Raise A Catboy Shards explained on Roblox: how it works, what it affects, the best way to use it and mistakes to avoid. Updated with full tables and tips.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Raise A Catboy Shards Guide: How It Works & Best Tips",
+      "lead": "There’s no confirmed location list or spending guide for Raise A Catboy shards, including the pickups players search for as crystal shards. Don’t treat a crystal-shaped object as a shard or assume you need one to unlock an area. If you find a possible pickup, read its on-screen name and note whether interacting with it changes a counter or objective. If a gate stops you, read its requirement before looking for collectibles. The checklist below shows what to check before retracing a route or spending anything.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "how-to-tell-whether-a-pickup-is-a-crystal-shard",
+        "heading": "How to Tell Whether a Pickup Is a Crystal Shard",
+        "intro": "Treat “shard” and “crystal shard” as search terms, not as two separate items. When you find something that looks like a shard in Raise A Catboy, check two things separately: what the game calls it and whether the game says you collected it. A prompt can name an object without confirming that you picked it up.",
+        "table": {
+          "caption": "Raise A Catboy Shards at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "How to Tell Whether a Pickup Is a Crystal Shard",
+              "Treat “shard” and “crystal shard” as search terms, not as two separate items."
+            ],
+            [
+              "Where to Look for Crystal Shard Location Clues",
+              "If you spot a possible crystal shard in Raise A Catboy, start your return trip from the same entrance or landmark you passed on the way in."
+            ],
+            [
+              "What to Check Before Spending a Shard",
+              "If Raise A Catboy shows you a trade that asks for shards, check what it takes and what it gives you before accepting."
+            ],
+            [
+              "Read the Gate Requirement Before Hunting for Shards",
+              "Use the requirement shown at the entrance to decide what to work on next."
+            ]
+          ]
+        },
+        "paragraphs": [
+          "Treat “shard” and “crystal shard” as search terms, not as two separate items. When you find something that looks like a shard in Raise A Catboy, check two things separately: what the game calls it and whether the game says you collected it. A prompt can name an object without confirming that you picked it up."
+        ],
+        "bullets": [
+          "Read the prompt before interacting. If it shows both an action and an object name, note which words name the object. An action-only prompt tells you what you can do, not what the object is.",
+          "Copy the item name exactly as it appears. If the game uses a different name from the one you searched for, keep the on-screen wording rather than changing it to “crystal shard.”",
+          "Interact once, then look for a response tied to that action. If a message appears, check whether it names the item. If a counter changes, read its label before counting that change as shard progress.",
+          "If the object disappears but you see no item name or collection message, leave it unnamed. You can note that it disappeared without counting it as a shard pickup."
+        ]
+      },
+      {
+        "id": "where-to-look-for-crystal-shard-location-clues",
+        "heading": "Where to Look for Crystal Shard Location Clues",
+        "intro": "If you spot a possible crystal shard in Raise A Catboy, start your return trip from the same entrance or landmark you passed on the way in. Write down the turns you took from there while they're fresh. A note like \"just past the first corner on the left\" is easier to follow than a screenshot that shows only the object.",
+        "paragraphs": [
+          "Treat another player's sighting as a lead for one spot, not a route. If their directions stop at \"near the entrance,\" ask which entrance they used and what was next to the object. If you reach the same spot and see nothing, note that separately rather than treating the original sighting as a guaranteed spawn."
+        ],
+        "bullets": [
+          "Record the area name if the game shows one. Otherwise, describe where you entered so you can start from the same place.",
+          "Choose a fixed landmark you can recognize on the way back. Note which side of it the object was on, using your direction of approach as a reference.",
+          "Note whether an interaction prompt appeared and where you were standing when it did. If you take a screenshot, frame it wide enough to show both the object and the landmark."
+        ]
+      },
+      {
+        "id": "what-to-check-before-spending-a-shard",
+        "heading": "What to Check Before Spending a Shard",
+        "intro": "If Raise A Catboy shows you a trade that asks for shards, check what it takes and what it gives you before accepting. Base your decision on the offer in front of you rather than assuming that spending shards will help you progress.",
+        "paragraphs": [
+          "If Raise A Catboy shows you a trade that asks for shards, check what it takes and what it gives you before accepting. Base your decision on the offer in front of you rather than assuming that spending shards will help you progress."
+        ],
+        "bullets": [
+          "Match the requested item to the exact name on your inventory entry, if one is shown. A similar icon is not enough to tell whether the trade asks for the item you have.",
+          "Check the total cost for the quantity you are about to accept. If your balance is visible, subtract the cost to see what you would have left.",
+          "Read the stated result and decide whether it helps with what you are trying to do now. If the offer lists a condition or limit, check that it applies the way you expect before you accept.",
+          "If the offer does not clearly show what you would give up or what you would get, back out rather than accepting just to see what happens."
+        ]
+      },
+      {
+        "id": "read-the-gate-requirement-before-hunting-for-shards",
+        "heading": "Read the Gate Requirement Before Hunting for Shards",
+        "intro": "Use the requirement shown at the entrance to decide what to work on next. If the gate shows a required amount, compare it with your current amount for the exact stat or item named. Check the entrance you actually want to open rather than applying a requirement you saw at another gate.",
+        "paragraphs": [
+          "If the gate asks for Speed, use the Speed & Cat Wheel Guide to train on your Cat Wheel and check your progress against the number shown at the gate.",
+          "If the gate names an item, look for that exact name instead of assuming the item is a shard. If there’s no readable requirement, leave the gate for now rather than starting a shard hunt based on a guess."
+        ]
+      }
+    ],
+    "faq": [],
+    "relatedSlugs": [
+      "catboys",
+      "eggs",
+      "index"
+    ],
+    "lastReviewed": "2026-11-29",
+    "parentSlug": null
+  },
+  {
+    "enabled": true,
+    "slug": "snowflake",
+    "pageType": "guide",
+    "navLabel": "Snowflake",
+    "title": "Raise A Catboy Snowflakes Explained (2026) – Mechanics",
+    "description": "Snowflake in Raise A Catboy on Roblox: how it works, step-by-step tips and what experienced players do differently. Updated with full tables and tips.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Raise A Catboy Snowflakes Explained: Mechanics, Tips & Mistakes",
+      "lead": "Looking for Raise A Catboy snowflakes? Firstlight Studio’s Roblox description doesn’t identify snowflake locations, a total to collect, or a use for them. If you spot a snowflake-shaped object, look for an in-game label or prompt before treating it as a collectible. If you’re trying to unlock an area, read the requirement at the entrance before spending time on a search. The checks below show how to identify a possible pickup, note a location you can return to, and decide whether it helps with your next goal.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "a-snowflake-shape-alone-doesn-t-identify-a-pickup",
+        "heading": "A Snowflake Shape Alone Doesn’t Identify a Pickup",
+        "intro": "Read the prompt before acting. An item name tells you what the game calls the object, but the action text tells you what you can do with it. If the prompt only offers to inspect the object, don’t count that as a pickup.",
+        "table": {
+          "caption": "Raise A Catboy Snowflakes at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "A Snowflake Shape Alone Doesn’t Identify a Pickup",
+              "Read the prompt before acting."
+            ],
+            [
+              "Check the Gate Before Hunting for Snowflakes",
+              "If the gate asks for Speed, run on your Cat Wheel to raise it."
+            ]
+          ]
+        },
+        "paragraphs": [
+          "If the game offers a pickup action, use it once and watch for a message that names what you received. If a counter already labeled for snowflakes is visible, note its value before interacting and compare it immediately afterward. A change in an unrelated counter doesn’t tell you what you collected.",
+          "If the object disappears without a pickup message or a change to a matching counter, leave it out of your tally. No prompt or feedback means you don’t have enough information to count that encounter, not that every similar object is decorative."
+        ]
+      },
+      {
+        "id": "check-the-gate-before-hunting-for-snowflakes",
+        "heading": "Check the Gate Before Hunting for Snowflakes",
+        "intro": "If the gate asks for Speed, run on your Cat Wheel to raise it. When the entrance shows a target, compare it with your current Speed so you know how much more training you need before heading back.",
+        "paragraphs": [
+          "If you already meet the displayed Speed target but the gate still won’t open, reread the full requirement for another condition. A gate staying closed isn’t a reason to start hunting for snowflakes. If the entrance doesn’t show a requirement at all, leave it off your snowflake route rather than guessing what opens it.",
+          "For help tracking your training progress, see the Raise A Catboy Speed & Cat Wheel Guide."
+        ]
+      }
+    ],
+    "faq": [],
+    "relatedSlugs": [
+      "catboys",
+      "eggs",
+      "index"
+    ],
+    "lastReviewed": "2026-11-29",
+    "parentSlug": null
+  },
+  {
+    "enabled": true,
+    "slug": "use-instant-hatch",
+    "pageType": "guide",
+    "navLabel": "Use Instant Hatch",
+    "title": "How To Use Instant Hatch In Raise A Catboy (2026) | Guide",
+    "description": "How To Use Instant Hatch In Raise A Catboy on Roblox: the quickest method step by step, what you need first, faster alternatives and fixes if it does not work.",
+    "navVisible": true,
+    "hero": {
+      "heading": "How To Use Instant Hatch In Raise A Catboy: Step-by-Step Guide",
+      "lead": "If you're looking up how to use Instant Hatch in Raise A Catboy, look for Hatch All once you have an egg at your café. Hatch All is listed in the shop catalog, but the listing doesn't establish whether there's a separate Instant Hatch button. If a hatch offer appears, read what it says it will hatch before confirming anything. If there's no shortcut on your screen, use the regular café hatch. The steps below show what to check before choosing a hatch option and when Speed training can help with the trip back.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "bring-an-egg-back-to-your-caf-first",
+        "heading": "Bring an Egg Back to Your Café First",
+        "intro": "If you don’t have an egg yet, start with the egg guide for help getting one. If you’ve already picked one up, focus on getting it back safely before deciding how to hatch it.",
+        "table": {
+          "caption": "How To Use Instant Hatch In Raise A Catboy at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Bring an Egg Back to Your Café First",
+              "If you don’t have an egg yet, start with the egg guide for help getting one."
+            ],
+            [
+              "Look for Hatch All by Its Catalog Name",
+              "Hatch All is the name to look for in the Raise A Catboy shop catalog."
+            ],
+            [
+              "Read the Hatch Prompt Before You Confirm",
+              "Start with the hatch options shown in your game."
+            ],
+            [
+              "Train Speed When the Return Trip Is the Slow Part",
+              "If the trip back to your café is what slows you down, run on the Cat Wheel to build Speed."
+            ]
+          ]
+        },
+        "paragraphs": [
+          "Treat the café as the starting point for checking your hatch options, not as a step that unlocks Hatch All."
+        ],
+        "bullets": [
+          "Take an egg from the Catboys.",
+          "Escape with the egg and bring it safely back to your café.",
+          "To hatch it the regular way, hatch the egg at your café to add a Catboy to your collection."
+        ]
+      },
+      {
+        "id": "look-for-hatch-all-by-its-catalog-name",
+        "heading": "Look for Hatch All by Its Catalog Name",
+        "intro": "Hatch All is the name to look for in the Raise A Catboy shop catalog. The catalog listing confirms that the item exists, but its name alone does not establish that the game labels it “Instant Hatch” or that both phrases describe the same action.",
+        "paragraphs": [
+          "Before purchasing, check the item’s current details in the shop and compare them with the hatch options shown at your café. The catalog entry is identified as a Developer Product, which describes its shop type but does not tell you whether its effect is permanent. For a broader look at Hatch All and other shop entries, see the items guide."
+        ]
+      },
+      {
+        "id": "read-the-hatch-prompt-before-you-confirm",
+        "heading": "Read the Hatch Prompt Before You Confirm",
+        "intro": "Start with the hatch options shown in your game. Before confirming a shortcut, check two things: which eggs the offer covers and whether it asks you to make a purchase.",
+        "paragraphs": [
+          "Start with the hatch options shown in your game. Before confirming a shortcut, check two things: which eggs the offer covers and whether it asks you to make a purchase."
+        ],
+        "bullets": [
+          "If the prompt describes which eggs it covers, match that description to the egg or eggs you want to hatch. Don't assume the offer applies to every egg just because the option has “All” in its name.",
+          "If a purchase prompt opens, read the offer and the displayed price before approving it. Back out if you can't tell what the purchase will hatch or if it covers more eggs than you meant to hatch.",
+          "If no shortcut appears or the offer doesn't clearly cover the egg you want, use the regular café hatch.",
+          "If you confirm but don't get the result you expected, read any message the game displays and check which eggs, if any, are still unhatched before trying again. Don't approve a second purchase just to see whether the first one worked."
+        ]
+      },
+      {
+        "id": "train-speed-when-the-return-trip-is-the-slow-part",
+        "heading": "Train Speed When the Return Trip Is the Slow Part",
+        "intro": "If the trip back to your café is what slows you down, run on the Cat Wheel to build Speed. On your next egg run, try the same route back so you can compare the return trip without also changing your route.",
+        "paragraphs": [
+          "If the egg is already at your café, check the hatch options instead of doing another training session for that egg. Speed helps with movement; it isn't a shortcut for the hatch itself.",
+          "See the Speed and Cat Wheel guide for more on training and checking the requirements for your next area."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Does the Developer Product label mean a hatch shortcut is permanent?",
+        "answer": "No. Developer Product is a Roblox catalog category, not a promise that an effect lasts. Before buying a hatch shortcut for future eggs, look for wording that explicitly says it applies to future hatches. Don't assume the purchase covers another batch just because you see that label."
+      },
+      {
+        "question": "Can an egg's rarity label tell me the odds before I hatch it?",
+        "answer": "Use the rarity label to identify a tier, not to estimate your chances. The documented labels aren't a drop-rate table. If you're deciding whether an egg is worth hatching sooner, don't treat the tier name as a percentage or a guarantee of which Catboy you'll get."
+      },
+      {
+        "question": "How can I check what a hatch added to my collection?",
+        "answer": "If your game shows a collection tracker, check it before and after one hatch so you can compare the entries. If you know the name shown on the hatch result, use it to look up the character in the Catboys list. The lookup helps identify the character; the tracker comparison tells you whether the displayed collection changed."
+      }
+    ],
+    "relatedSlugs": [
+      "eggs",
+      "items",
+      "index"
+    ],
+    "lastReviewed": "2026-11-29",
+    "parentSlug": null
+  },
+  {
+    "enabled": true,
+    "slug": "cat-boy",
+    "pageType": "guide",
+    "navLabel": "Cat Boy",
+    "title": "Raise A Catboy Raise A Cat Boy (2026) – Tips & Strategy",
+    "description": "Get more out of cat boy in Raise A Catboy on Roblox: the mechanics that matter, a simple strategy to follow and the traps to avoid. Updated for Roblox players.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Raise A Catboy Raise A Cat Boy: Strategy, Key Mechanics & What to Avoid",
+      "lead": "For “raise a catboy raise a cat boy,” start by building a café collection that earns money every second. Your next priority depends on whether you need another hatch, better movement, or help identifying a Catboy you already collected.\n\nRunning on your Cat Wheel increases Speed, while later areas introduce faster guards and rarer eggs. Match a hatch result to the Catboys list by its displayed name, and read a shop offer’s details before making a purchase.\n\nThe decision table and steps below connect these choices into a practical routine, with pointers to the dedicated guides for each system.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "build-your-caf-collection-through-egg-runs",
+        "heading": "Build Your Café Collection Through Egg Runs",
+        "intro": "For your first collection run in Raise A Catboy, take an egg from the Catboys, escape back to your café, and hatch it there. Once you've collected a Catboy, it earns you money every second. Treat the hatch as the finish line for that first run: getting the egg back is progress, but it's the Catboy you hatch that contributes to your café income.",
+        "table": {
+          "caption": "Raise A Catboy Raise A Cat Boy at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Build Your Café Collection Through Egg Runs",
+              "For your first collection run in Raise A Catboy, take an egg from the Catboys, escape back to your café, and hatch it there."
+            ],
+            [
+              "Train Speed When Returning With Eggs Becomes Difficult",
+              "Train Speed if guards keep catching you on the way back with an egg."
+            ],
+            [
+              "Identify Your Hatch Before Comparing Catboys",
+              "In the Raise A Catboy Catboys List, search for the name shown on your hatch result or Index entry, then check the Rarity column against the label you…"
+            ],
+            [
+              "Read Shop Details Before Paying for a Shortcut",
+              "Before confirming a Raise A Catboy shop purchase, check what the offer provides, whether it solves the problem you have right now, and how long any…"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "For more on finding and hatching eggs, see the Raise A Catboy Eggs guide.",
+          "Choose your next action based on where your last run ended. A run that stopped on the way back calls for a different next step than one that ended with an egg waiting at the café.",
+          "For an overview of how collecting fits with the rest of the game, return to the Raise A Catboy homepage."
+        ],
+        "bullets": [
+          "If you're about to attempt your first run, pick out your way back to the café before taking an egg so you know where you're headed once you have it.",
+          "If you made it back with an egg but haven't hatched it, finish that hatch before heading out to look for another.",
+          "If you keep getting stopped on the return trip, pause collection attempts and work on Speed with the Cat Wheel.",
+          "If you're getting back comfortably and want to grow your café income, try another run in the area you already know before moving on to an area with faster guards."
+        ]
+      },
+      {
+        "id": "train-speed-when-returning-with-eggs-becomes-difficult",
+        "heading": "Train Speed When Returning With Eggs Becomes Difficult",
+        "intro": "Train Speed if guards keep catching you on the way back with an egg. Running on the Cat Wheel builds Speed, and later areas have faster guards. For help with wheel training, see the Raise A Catboy Speed & Cat Wheel Guide.",
+        "paragraphs": [
+          "Before you train, note your current Speed and check what the area you want to enter requires in your session. If the game shows a Speed requirement, compare it with your current value, then check again after using the wheel. If the display lists a different condition you haven't met, focus on that condition instead of assuming more Speed will unlock the area.",
+          "Treat access and the return trip as separate checks. Meeting a displayed requirement tells you about access, not whether you can get past the guards with an egg. Use your recent attempts in that area to decide what to do next."
+        ],
+        "bullets": [
+          "Make another collection attempt if you can already return reliably from an area you have access to and your immediate goal is another hatch.",
+          "Use the Cat Wheel if guards repeatedly catch you on the return trip, then retry in the same area to see whether getting back feels easier.",
+          "Don't judge your progress from a single failed run. If you've only tried once and can still enter the area, another attempt can help you tell whether the return trip is a recurring problem."
+        ]
+      },
+      {
+        "id": "identify-your-hatch-before-comparing-catboys",
+        "heading": "Identify Your Hatch Before Comparing Catboys",
+        "intro": "In the Raise A Catboy Catboys List, search for the name shown on your hatch result or Index entry, then check the Rarity column against the label you see in game.",
+        "paragraphs": [
+          "Start with the full name as displayed rather than a nickname or partial spelling. If a result looks close but the name or rarity differs, recheck the hatch result before using that row. If you still can't find a match, leave the character unmatched rather than borrowing details from a similar entry.",
+          "Once you have the right row, check Cash/s only if you're comparing income. A blank or a dash means the list gives no amount for that Catboy; it doesn't mean the Catboy earns zero. Compare entries numerically only when both rows show a value. If one amount is missing, you can still check the characters' rarity labels, but those labels don't tell you which earns more."
+        ],
+        "bullets": [
+          "Use Name to answer “Is this the character I hatched?”",
+          "Use Rarity to answer “Does the listing show the same rarity I see in game?”",
+          "Use Record to answer “Where did this character appear?”",
+          "Use Cash/s to answer “What income per second is listed for this character?”"
+        ]
+      },
+      {
+        "id": "read-shop-details-before-paying-for-a-shortcut",
+        "heading": "Read Shop Details Before Paying for a Shortcut",
+        "intro": "Before confirming a Raise A Catboy shop purchase, check what the offer provides, whether it solves the problem you have right now, and how long any stated effect lasts. The Items guide covers Hatch All, café treadmills, and care products.",
+        "paragraphs": [
+          "Start with the task you want to finish. If you're buying to help with a hatch, look for wording that says which eggs the offer covers. If you're considering café equipment or a care item, look for the specific action or benefit the description promises. A name can help you find an offer, but it doesn't tell you what's included or whether a stated condition applies to your situation.",
+          "Developer Product is a Roblox catalog label, not a promise that an effect lasts forever. Read any duration alongside the benefit it describes: an offer can tell you what you receive without saying how long its effect lasts. If the offer gives no duration, don't count on the effect carrying over to your next session."
+        ],
+        "bullets": [
+          "Check what the listed price covers: a single item, a stated quantity, or an effect described in the offer.",
+          "Look for any stated condition on when or where you can use the purchase, and check whether you meet it now.",
+          "Compare offers by what you'd actually use. A larger quantity doesn't answer a question about how long an effect lasts."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How does cat boy work in Raise A Catboy?",
+        "answer": "Your collected Catboys provide money every second at your café. Hatching eggs adds Catboys to that collection, giving successful collection trips an ongoing income role. For a new player, completing a hatch is a practical first milestone before deciding which part of progression to work on next."
+      },
+      {
+        "question": "Is cat boy worth it in Raise A Catboy?",
+        "answer": "Collecting Catboys contributes directly to café income, so it serves a clear progression purpose. The value of a particular character takes more information to judge. Check its displayed details before comparing it with another hatch, especially when a directory entry has no Cash/s amount available."
+      },
+      {
+        "question": "What is the best cat boy strategy in Raise A Catboy?",
+        "answer": "A practical approach is to choose your next task from the obstacle you can see. If returning with eggs is difficult, consider Cat Wheel training and compare your progress with the requirements shown in your game. If you need to identify a hatch, use its displayed name in the Catboys list."
+      }
+    ],
+    "relatedSlugs": [
+      "speed-and-cat-wheel",
+      "eggs",
+      "index"
+    ],
+    "lastReviewed": "2026-11-29",
+    "parentSlug": null
   }
 ]
