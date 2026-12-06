@@ -189,7 +189,11 @@
       "shard",
       "snowflake",
       "use-instant-hatch",
-      "cat-boy"
+      "cat-boy",
+      "characters",
+      "more-incubator",
+      "more-speed",
+      "secrets"
     ],
     "lastReviewed": "2026-11-06",
     "sources": [
@@ -1015,7 +1019,10 @@
       "shard",
       "snowflake",
       "use-instant-hatch",
-      "cat-boy"
+      "cat-boy",
+      "more-incubator",
+      "more-speed",
+      "secrets"
     ],
     "lastReviewed": "2026-11-09",
     "sources": [
@@ -1288,7 +1295,9 @@
     "lastReviewed": "2026-11-17",
     "relatedSlugs": [
       "shard",
-      "snowflake"
+      "snowflake",
+      "characters",
+      "value-list"
     ]
   },
   {
@@ -1681,7 +1690,10 @@
     ],
     "lastReviewed": "2026-11-26",
     "relatedSlugs": [
-      "use-instant-hatch"
+      "use-instant-hatch",
+      "characters",
+      "more-incubator",
+      "value-list"
     ]
   },
   {
@@ -1852,7 +1864,9 @@
     ],
     "lastReviewed": "2026-11-26",
     "relatedSlugs": [
-      "cat-boy"
+      "cat-boy",
+      "more-speed",
+      "secrets"
     ]
   },
   {
@@ -1949,7 +1963,8 @@
     "relatedSlugs": [
       "catboys",
       "eggs",
-      "index"
+      "index",
+      "value-list"
     ],
     "lastReviewed": "2026-11-29",
     "parentSlug": null
@@ -2238,6 +2253,582 @@
       "index"
     ],
     "lastReviewed": "2026-11-29",
+    "parentSlug": null
+  },
+  {
+    "enabled": true,
+    "slug": "characters",
+    "pageType": "database",
+    "navLabel": "Characters",
+    "title": "Raise A Catboy Roblox All Characters List (2026) – Stats",
+    "description": "All Raise A Catboy characters on Roblox in one table: what each one does, how to get it, and which to prioritise first. Updated with full tables and tips.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Raise A Catboy Roblox All Characters: Full List, Stats & How to Get Them",
+      "lead": "The Raise A Catboy Roblox all characters list currently points to 18 Catboys recorded in the game’s Index and gameplay captures from November 4–6. The available entries identify a character by its hatch-result or Index name and show a rarity label and capture record where recorded. To collect Catboys, take an egg from the Catboys, bring it back safely to your café, and hatch it. Later areas are described as having rarer eggs and faster guards. The sections below explain how to use the list, check unlock context, and judge what the recorded details can tell you.",
+      "eyebrow": "Database"
+    },
+    "sections": [
+      {
+        "id": "use-the-catboys-list-to-match-a-character",
+        "heading": "Use the Catboys List to Match a Character",
+        "intro": "Open the Raise A Catboy Catboys list and search for the exact name shown on your hatch result. If you’ve already closed the result, use the name in your in-game Index instead. Start with the name, not the rarity: if you hatched Hawk, look for Hawk first, then check that the row says Rare.",
+        "table": {
+          "caption": "Raise A Catboy Roblox All Characters at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Use the Catboys List to Match a Character",
+              "Open the Raise A Catboy Catboys list and search for the exact name shown on your hatch result."
+            ],
+            [
+              "How Egg Hatches Add Catboys to Your Collection",
+              "Picking up an egg doesn’t tell you which Catboy you’ve collected."
+            ],
+            [
+              "What Rarity Labels Tell You—and What They Do Not",
+              "A Catboy’s rarity tells you how it’s labeled, not how it performs."
+            ],
+            [
+              "How to Choose Which Catboys to Prioritise",
+              "There is no verified performance ranking for Raise A Catboy characters, so treat this list as a way to identify and track entries—not as a “best…"
+            ]
+          ]
+        },
+        "paragraphs": [
+          "Read across the matching row. Rarity is the label shown for that character, while Record tells you where the entry appeared, such as in the Index or a gameplay capture. The Record column doesn’t tell you where to find the character in the game. If the name matches but the rarity on your screen differs, double-check the Index entry before treating the row as a match."
+        ],
+        "bullets": [
+          "A dash in Cash/s means the capture didn’t show an earnings figure for that row, not that the character earns zero."
+        ]
+      },
+      {
+        "id": "how-egg-hatches-add-catboys-to-your-collection",
+        "heading": "How Egg Hatches Add Catboys to Your Collection",
+        "intro": "Picking up an egg doesn’t tell you which Catboy you’ve collected. The character is revealed when the egg hatches. If you’re trying to fill a gap in your collection, count the hatch result, not the egg you carry home.",
+        "paragraphs": [
+          "Bring the egg back to your café before trying to hatch it. Once you take an egg from the Catboys, make the return trip your next goal. Later areas offer rarer eggs, but they also have faster guards. If you’re deciding where to make your next run, consider whether you can get the egg back safely, not just whether you can reach it.",
+          "After the hatch, read the character name on the result. If your game shows the Index, you can compare it before and after the hatch to check whether the character is new to your collection. Keep the egg’s location separate from the result: where you found one egg isn’t enough to establish a reliable way to get that same Catboy again.",
+          "For more help with finding eggs and bringing them home, see Raise A Catboy Eggs: How to Find and Hatch Eggs."
+        ]
+      },
+      {
+        "id": "what-rarity-labels-tell-you-and-what-they-do-not",
+        "heading": "What Rarity Labels Tell You—and What They Do Not",
+        "intro": "A Catboy’s rarity tells you how it’s labeled, not how it performs. For example, Tanjiro is listed as Common and Hawk as Rare. That distinction tells you which category each belongs to, but it doesn’t tell you how often either one hatches, how much cash it earns per second, or whether one is more powerful than the other.",
+        "paragraphs": [
+          "Read the Rarity and Cash/s columns separately. If a character’s Cash/s cell has a dash, the listing doesn’t give an income figure for that character. It doesn’t mean the character earns zero, and its rarity isn’t a substitute for the missing number. Likewise, a Rare label doesn’t tell you which egg to choose or how many hatches to expect before you get the character.",
+          "See the Raise A Catboy Rarities guide for all 11 labels documented in Roblox developer-product names as of November 3, from Common to Divine. It’s a reference for tier names, not an official drop-rate table. Use it when you want to check a label’s exact wording—for example, Secret and Super Secret are listed separately. The order of the labels is not a guaranteed unlock path: seeing a tier in the reference doesn’t tell you which area you need to reach or which tier you’ll get next."
+        ]
+      },
+      {
+        "id": "how-to-choose-which-catboys-to-prioritise",
+        "heading": "How to Choose Which Catboys to Prioritise",
+        "intro": "There is no verified performance ranking for Raise A Catboy characters, so treat this list as a way to identify and track entries—not as a “best Catboy” tier list. The Index is reported as a collection-tracking feature, but its completion rules and rewards have not been confirmed. If your game shows a tracker, compare it before and after a hatch to see which entry it records.",
+        "paragraphs": [
+          "When checking a character, match the name shown on your hatch result or Index entry first. Then use the recorded rarity label and capture information as identification details. The companion Catboys list includes entries such as Tanjiro, Hawk, Bachira, and Sakuta, but those labels and records do not establish income, strength, drop odds, or collection priority."
+        ],
+        "bullets": [
+          "Prioritise an entry when your own goal supports it: for example, filling a missing Index slot or checking a particular name against your collection.",
+          "Use the rarity label to confirm that you have the matching entry, not to assume how difficult it is to hatch or how useful it will be.",
+          "Treat a recorded capture as context for that entry, not proof that the same conditions or results apply to every player.",
+          "For collection progress, check what your in-game tracker records after a hatch; completion requirements and any rewards remain unconfirmed."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How many characters are recorded in Raise A Catboy?",
+        "answer": "A November 4–6 Index and gameplay capture records 18 Catboys. That is a dated directory count, so check the in-game Index and the Catboys list for additions beyond that snapshot. The available records include examples such as Tanjiro, Hawk, Bachira, and Sakuta."
+      },
+      {
+        "question": "Which character is best in Raise A Catboy?",
+        "answer": "The character records identify names and, for listed entries, rarity and capture details. They do not establish a performance ranking or confirm that one Catboy earns more or progresses faster than another. Compare the details shown in your own game before choosing a priority."
+      },
+      {
+        "question": "How do you unlock characters in Raise A Catboy?",
+        "answer": "Take an egg from the Catboys, escape back to your café with it, and hatch it to collect a Catboy. The official description says later areas contain rarer eggs and faster guards, but it does not provide a complete spawn map or guaranteed route."
+      },
+      {
+        "question": "Which characters should you get first in Raise A Catboy?",
+        "answer": "The available character records do not verify a best-first order. Use the Catboys list to match names and rarity labels from your hatch results, then check your collection tracker if it appears in your game. The Index guide explains how to compare collection progress."
+      }
+    ],
+    "relatedSlugs": [
+      "catboys",
+      "items",
+      "eggs"
+    ],
+    "lastReviewed": "2026-12-06",
+    "parentSlug": null
+  },
+  {
+    "enabled": true,
+    "slug": "more-incubator",
+    "pageType": "guide",
+    "navLabel": "More Incubator",
+    "title": "How to Get More Incubators in Raise A Catboy (2026)",
+    "description": "How to Get More Incubators in Raise A Catboy on Roblox: the quickest method step by step, what you need first. Includes updated tables and progression tips.",
+    "navVisible": true,
+    "hero": {
+      "heading": "How to Get More Incubators in Raise A Catboy: Step-by-Step Guide",
+      "lead": "If you’re looking for how to get more incubators in Raise A Catboy, start by looking for an offer named More Incubators. If it appears, read the description before buying to see whether it adds places for eggs and what it costs. First, check whether your problem is finding room for another egg or waiting for one you’ve already placed. Hatch All is a separate shop listing, so don’t assume it adds slots. The comparison and steps below show what to check before spending and how to tell whether you gained room for another egg.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "look-for-the-more-incubators-offer",
+        "heading": "Look for the More Incubators Offer",
+        "intro": "Open the shop and look for an entry named More Incubators. If it appears, read its description before purchasing: check whether it explicitly adds places for eggs, note the displayed price and payment type, and look for any stated requirements. The shop also lists Hatch All, café treadmills, and care products, so identify the exact offer rather than assuming another item adds capacity.",
+        "table": {
+          "caption": "How to Get More Incubators in Raise A Catboy at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Look for the More Incubators Offer",
+              "Open the shop and look for an entry named More Incubators."
+            ],
+            [
+              "Check Whether You Need Another Egg Slot",
+              "In Raise A Catboy, you take an egg from the Catboys, bring it safely back to your café, and hatch it there; see the Eggs guide for the full run."
+            ],
+            [
+              "Compare More Incubators With Hatch All",
+              "Choose the offer based on what you want to happen next."
+            ],
+            [
+              "Check What Changed Before Buying Again",
+              "If you bought More Incubators after the offer explicitly promised extra egg space, check how many eggs you can have placed at once."
+            ]
+          ]
+        },
+        "paragraphs": [
+          "Proceed only if the description matches your goal of placing another egg. If the offer is absent or its description does not clearly say it adds egg space, do not assume a purchase will increase capacity. Cataloging an item as a Developer Product alone does not establish whether its effect is permanent or whether buying again would add more room."
+        ],
+        "bullets": [
+          "Confirm the offer name is More Incubators.",
+          "Check what the description says it adds and whether any requirements are shown.",
+          "Review the displayed price and payment type before accepting.",
+          "Buy only when the stated effect matches the extra egg space you want."
+        ]
+      },
+      {
+        "id": "check-whether-you-need-another-egg-slot",
+        "heading": "Check Whether You Need Another Egg Slot",
+        "intro": "In Raise A Catboy, you take an egg from the Catboys, bring it safely back to your café, and hatch it there; see the Eggs guide for the full run.",
+        "paragraphs": [
+          "The clearest sign that you might need another incubator slot is that you have an egg ready to place, the spaces you can see are occupied, and the game won't let you place it. A failed attempt on its own doesn't tell you whether the café is full. Run through these checks before spending:",
+          "If the egg goes into an open space, you have enough room for that egg. If a space looks open but the egg still won't go in, follow any prompt the game gives you rather than assuming you need more room. If every visible space is occupied, try placing the same egg again if a space opens up. If it goes in then, that points to a capacity problem rather than a problem placing the egg itself."
+        ],
+        "bullets": [
+          "Make sure you have an egg ready to place. If you came back to the café without one, get an egg back safely before trying to test capacity.",
+          "Look at the placement spaces you can see. Check whether any look empty or whether each already holds an egg.",
+          "Try placing the next egg and watch what happens. Note whether it goes in, the game shows a message, or nothing changes."
+        ]
+      },
+      {
+        "id": "compare-more-incubators-with-hatch-all",
+        "heading": "Compare More Incubators With Hatch All",
+        "intro": "Choose the offer based on what you want to happen next. If you want to place another egg while the current ones are still incubating, look for a capacity increase. If you’re happy with the number of eggs you can place and just want the ones you’ve placed to hatch sooner, look for a hatching effect instead.",
+        "paragraphs": [
+          "Use the comparison below to match what’s holding you up with the offer to inspect and the wording that would make it worth considering.",
+          "If you have eggs incubating and another egg waiting for space, decide which result you want: room to place that extra egg without waiting, or a hatch that could free up an existing spot. Freeing a spot is not the same as adding one.",
+          "See the Raise A Catboy Items Guide for shop listings. For Hatch All in particular, check which eggs the offer says it covers and when it says they’ll hatch. The name alone doesn’t tell you the timing."
+        ],
+        "bullets": [
+          "What’s holding you up: There’s no room for one more egg. Offer to inspect: More Incubators. What it needs to say: You’ll be able to incubate more eggs at the same time.",
+          "What’s holding you up: You’re waiting for eggs you’ve already placed. Offer to inspect: Hatch All. What it needs to say: The purchase will finish or speed up hatching for the eggs you’re waiting on."
+        ]
+      },
+      {
+        "id": "check-what-changed-before-buying-again",
+        "heading": "Check What Changed Before Buying Again",
+        "intro": "If you bought More Incubators after the offer explicitly promised extra egg space, check how many eggs you can have placed at once. Use the point where you ran out of room before the purchase as your baseline. With that many eggs still in place, try adding another without waiting for one to hatch.",
+        "paragraphs": [
+          "If the next egg stays in place alongside the others, you’ve confirmed that you can hold more eggs at once. If it only goes in after another egg hatches, you may just be reusing the space that opened up. If you don’t have enough eggs on hand to reach your old limit, wait until you do rather than using your total hatch count to judge the purchase.",
+          "If the extra room isn’t apparent, reread the offer before spending again. A Developer Product label tells you how Roblox lists the offer, not how long the extra space lasts or whether buying it again adds more room. Look for terms that explicitly say what a repeat purchase gives you. If the offer is silent on that point, don’t buy it again just to find out."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can I pay for more incubators with the cash my Catboys earn?",
+        "answer": "Catboys earn money every second, but that income doesn’t tell you which currency an incubator offer accepts. Before saving up specifically for more slots, check the currency named in the offer itself. Only compare the listed price with your café cash if the offer actually asks for that cash."
+      },
+      {
+        "question": "Do later areas give me more incubators?",
+        "answer": "Later areas are described as having rarer eggs and faster guards. That makes reaching a new area useful if you’re looking for different eggs, but it doesn’t establish a café capacity upgrade. Don’t work toward a new area solely for another slot unless the game explicitly lists one as an unlock."
+      },
+      {
+        "question": "Did the Big Update add more incubator slots?",
+        "answer": "The Big Update announced café improvements alongside new zones and more Catboys. Café improvements is a broad description, not a promise of extra egg slots. The Updates guide covers the announcement; if you’re deciding whether to spend on capacity, look for wording that specifically says the offer adds room for eggs."
+      }
+    ],
+    "relatedSlugs": [
+      "items",
+      "eggs",
+      "index"
+    ],
+    "lastReviewed": "2026-12-06",
+    "parentSlug": null
+  },
+  {
+    "enabled": true,
+    "slug": "more-speed",
+    "pageType": "guide",
+    "navLabel": "More Speed",
+    "title": "How to Get More Speed in Raise A Catboy (2026) – Full Guide",
+    "description": "How to Get More Speed in Raise A Catboy on Roblox: the quickest method step by step, what you need first, faster alternatives and fixes if it does not work.",
+    "navVisible": true,
+    "hero": {
+      "heading": "How to Get More Speed in Raise A Catboy: Step-by-Step Guide",
+      "lead": "If you're looking for how to get more speed in Raise a Catboy, start by running on your Cat Wheel. The wheel is the direct way to build Speed, and the shop lists café treadmills that give more Speed per step. Note your Speed before and after a short run so you can see what changed. If you're training to open an area, compare your new total with the requirement shown at the entrance. The steps and comparison table below help you check your gains, decide when to retry a route, and judge whether a treadmill offer is worth considering.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "build-speed-on-the-cat-wheel-and-check-your-gain",
+        "heading": "Build Speed on the Cat Wheel and Check Your Gain",
+        "intro": "A higher Speed total after your run tells you that the wheel session added to your stat. To measure the gain, subtract your starting Speed from your ending Speed. Use the displayed total rather than judging by how fast your character looks on the wheel.",
+        "table": {
+          "caption": "How to Get More Speed in Raise A Catboy at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Build Speed on the Cat Wheel and Check Your Gain",
+              "A higher Speed total after your run tells you that the wheel session added to your stat."
+            ],
+            [
+              "Read the Next Gate Before Training for It",
+              "Go to the entrance of the area you want to open and read its prompt before heading back to the Cat Wheel."
+            ],
+            [
+              "Retry the Same Route if Guards Are Still Catching You",
+              "Getting through an entrance and getting past the guards inside are separate checks."
+            ],
+            [
+              "Compare Café Treadmill Offers by Speed per Step",
+              "The Cat Wheel is a training activity; café treadmills are separate shop offers."
+            ]
+          ]
+        },
+        "paragraphs": [
+          "If the number stays the same, check whether the wheel interaction actually started. If you only ran up to the wheel, go back to its prompt and start the activity before trying again. If you did run on the wheel, make sure you read the same Speed stat both times. If you checked a different number or forgot your starting total, take a fresh reading before your next run so you have a baseline you can use.",
+          "For more on what the stat does beyond wheel training, see the Speed & Cat Wheel Guide."
+        ],
+        "bullets": [
+          "Before you get on the Cat Wheel, find your current Speed total and write it down or take a screenshot.",
+          "Approach the Cat Wheel and follow the prompt shown in your game to start the activity.",
+          "Run on the wheel itself rather than running around your café.",
+          "After the run, return to the screen where you checked your starting Speed and compare the number under the same stat label."
+        ]
+      },
+      {
+        "id": "read-the-next-gate-before-training-for-it",
+        "heading": "Read the Next Gate Before Training for It",
+        "intro": "Go to the entrance of the area you want to open and read its prompt before heading back to the Cat Wheel. If the prompt gives a Speed target and your current total is lower, subtract your total from the target. The difference is how much more Speed to gain before you try that entrance again. Use the number shown at that gate rather than a requirement you remember from another area.",
+        "paragraphs": [
+          "Once you reach the displayed target, return to the same entrance and try it again. If it stays closed, reread the full prompt. Check whether it still asks for Speed, whether your current total matches the number shown there, and whether the prompt lists another condition. Meeting the displayed Speed target is a reason to check the entrance again, not a guarantee that it will open."
+        ],
+        "bullets": [
+          "If the prompt names a different requirement instead of Speed, follow that instruction rather than doing another round of wheel training.",
+          "If the entrance gives no Speed target, don't borrow one from another gate or assume the closed entrance means your Speed is too low.",
+          "If you meet the displayed Speed target and the prompt doesn't explain what else to do, leave that gate for now rather than training toward a higher number it doesn't ask for."
+        ]
+      },
+      {
+        "id": "retry-the-same-route-if-guards-are-still-catching-you",
+        "heading": "Retry the Same Route if Guards Are Still Catching You",
+        "intro": "Getting through an entrance and getting past the guards inside are separate checks. Later areas in Raise A Catboy have faster guards, so reaching a new area gives you another place to test your movement. If guards keep catching you, use the stretch where you struggled as a before-and-after comparison for your next training session.",
+        "paragraphs": [
+          "Choose a starting point and a visible landmark along the route you already attempted. Your goal might be reaching a corner or getting back to the entrance. Pick something you can recognize on both attempts, then follow these steps to compare the result."
+        ],
+        "bullets": [
+          "Before training again, note your current Speed and the point where a guard catches you on the chosen stretch.",
+          "After training, check your Speed total and return to the same starting point.",
+          "Follow a similar path toward the same landmark. Compare whether you reach it or where you get caught.",
+          "If you change paths, record that as a separate attempt so you can keep track of which route produced each result."
+        ]
+      },
+      {
+        "id": "compare-caf-treadmill-offers-by-speed-per-step",
+        "heading": "Compare Café Treadmill Offers by Speed per Step",
+        "intro": "The Cat Wheel is a training activity; café treadmills are separate shop offers. If you’re considering a treadmill, open its listing and check what the price buys before you confirm the purchase.",
+        "paragraphs": [
+          "A higher Speed gain per step tells you which offer gives more Speed for the same number of steps, provided both listings show comparable gains. It doesn’t tell you which treadmill builds Speed fastest over the same amount of time or which is worth the price. If a listing promises more Speed per step without showing an amount, you can identify the benefit but not tell how much or rank it against another offer.",
+          "If you can’t tell what the extra cost buys, keep training on the Cat Wheel rather than choosing by price alone. Browse the Items Guide for the café treadmill catalog."
+        ],
+        "bullets": [
+          "Read the effect: Check that the offer specifically mentions Speed per step rather than assuming every café item helps with training.",
+          "Compare the gain: If two listings show numbers, check that both use the same unit before comparing them.",
+          "Check the price: Read the amount shown before confirming, then decide whether the listed gain is enough to justify spending more."
+        ],
+        "steps": [
+          {
+            "heading": "Read the effect",
+            "description": "Check that the offer specifically mentions Speed per step rather than assuming every café item helps with training."
+          },
+          {
+            "heading": "Compare the gain",
+            "description": "If two listings show numbers, check that both use the same unit before comparing them."
+          },
+          {
+            "heading": "Check the price",
+            "description": "Read the amount shown before confirming, then decide whether the listed gain is enough to justify spending more."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Does the cash my Catboys earn count toward a Speed goal?",
+        "answer": "Catboys earn cash over time, while Speed is a separate stat you build through training. If your goal is to raise Speed, use the Speed reading to judge your progress. A rising cash balance tells you your café is earning money, not that your Speed has increased."
+      },
+      {
+        "question": "Should I look for shards before I start training?",
+        "answer": "Don't put off training because you spotted a crystal-shaped pickup. Its appearance doesn't tell you whether it's a shard or whether it has anything to do with the entrance you're trying to open. If a gate names a particular resource, use that wording to decide what to look for."
+      },
+      {
+        "question": "Does a Developer Product treadmill last forever?",
+        "answer": "Developer Product is a shop category, not a promise that the treadmill's effect is permanent. If duration matters to your decision, read the individual offer for wording about how long the effect lasts before you buy. Don't treat the product category itself as an answer."
+      }
+    ],
+    "relatedSlugs": [
+      "speed-and-cat-wheel",
+      "eggs",
+      "index"
+    ],
+    "lastReviewed": "2026-12-06",
+    "parentSlug": null
+  },
+  {
+    "enabled": true,
+    "slug": "value-list",
+    "pageType": "database",
+    "navLabel": "Value List",
+    "title": "How to Trade in Raise A Catboy (2026) – Step-by-Step Guide",
+    "description": "How to Trade in Raise A Catboy on Roblox: the quickest method step by step, what you need first, faster alternatives and fixes if it does not work. Read more.",
+    "navVisible": true,
+    "hero": {
+      "heading": "How to Trade in Raise A Catboy: Step-by-Step Guide",
+      "lead": "The quickest confirmed answer to how to trade in Raise A Catboy is that the published gameplay information does not provide a trade-in menu, exchange route, or item-for-reward procedure. The documented progression instead begins by taking an egg from a Catboy, escaping back to your café, and hatching it there. Before trying an exchange, check the prompt shown in your current server and separate normal egg progression from shop products or collection tracking. The sections below organize what you need first, the confirmed route, practical alternatives, and checks for unclear interactions.",
+      "eyebrow": "Database"
+    },
+    "sections": [
+      {
+        "id": "quick-answer-on-trading-in-raise-a-catboy",
+        "heading": "Quick Answer on Trading in Raise A Catboy",
+        "intro": "The official Raise A Catboy description does not list player-to-player trading or a way to turn in an item for a reward. That does not rule out an option in your current server, but it does mean there is no published trade menu or exchange location to head to.",
+        "table": {
+          "caption": "How to Trade in Raise A Catboy at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Quick Answer on Trading in Raise A Catboy",
+              "The official Raise A Catboy description does not list player-to-player trading or a way to turn in an item for a reward."
+            ],
+            [
+              "What You Need Before Trying an Exchange",
+              "Build Speed before exploring areas with faster guards."
+            ],
+            [
+              "Step-by-Step Method for the Confirmed Egg Route",
+              "Take an egg from the Catboys."
+            ],
+            [
+              "Faster Alternatives After You Progress",
+              "If you can enter a later area but faster guards are cutting your runs short, spend some time on the Cat Wheel before trying again."
+            ],
+            [
+              "Troubleshooting an Interaction That Does Not Work",
+              "Start with the exact wording of the prompt."
+            ]
+          ]
+        },
+        "paragraphs": [
+          "If you're trying to get another Catboy, hatching is the documented option. If you're trying to earn money, Catboys generate it over time. Those are different outcomes: hatching adds to your collection, while income comes from Catboys you already have. Neither requires assuming that another player or an exchange counter is involved.",
+          "If you came looking for a trade because someone mentioned one, ask them to name the menu or interaction they mean. Then use the wording on your own screen to tell a swap from a normal hatch or purchase."
+        ],
+        "bullets": [
+          "If the prompt offers to hatch an egg, treat it as hatching rather than a trade.",
+          "If you see a price but no mention of handing over an item or receiving something from another player, don't read the price as a trade value.",
+          "If a prompt explicitly offers an exchange, check what you would give up and what you would get before confirming."
+        ]
+      },
+      {
+        "id": "what-you-need-before-trying-an-exchange",
+        "heading": "What You Need Before Trying an Exchange",
+        "intro": "Build Speed before exploring areas with faster guards. The game description says running on the Cat Wheel increases Speed, while later areas introduce faster guards. This makes wheel training a relevant movement and progression step before you explore; it does not confirm that Speed unlocks a trade or exchange.",
+        "paragraphs": [
+          "Check the area you are in and read any interaction prompt shown in your server before acting. The published information does not establish an exchange requirement or explain how area access works, so do not assume that reaching a new area adds a trading option. For the full Speed and Cat Wheel explanation, see the separate Speed and Cat Wheel guide."
+        ]
+      },
+      {
+        "id": "step-by-step-method-for-the-confirmed-egg-route",
+        "heading": "Step-by-Step Method for the Confirmed Egg Route",
+        "intro": "Take an egg from the Catboys. Before you grab it, pick out the way back to your café so you know where to head once you have the egg.",
+        "paragraphs": [
+          "Bring the egg back to your café. Later areas contain rarer eggs, but their guards are faster. If you’re learning the route, try completing a run in an area you already know before going farther for a rarer egg.",
+          "Hatch the egg at your café and check which Catboy you got. The hatch is what adds a Catboy to your collection; picking up the egg and getting it back to the café are the steps that get you there. For more on where to look for eggs and how hatching fits into the run, see the Raise A Catboy Eggs guide."
+        ]
+      },
+      {
+        "id": "faster-alternatives-after-you-progress",
+        "heading": "Faster Alternatives After You Progress",
+        "intro": "If you can enter a later area but faster guards are cutting your runs short, spend some time on the Cat Wheel before trying again. Running on the wheel raises your Speed. If you’re still at the entrance and the game displays an area requirement, compare it with your current progress before deciding what to work on. Meeting an entry requirement and moving past the guards are two different problems.",
+        "paragraphs": [
+          "If your server shows an Index or collection tracker, check it before your next hatch, then look for the Catboy’s name afterward. Comparing one hatch at a time makes it easier to spot a new entry. If the name was already there, don’t count the hatch as a new discovery just because you received another Catboy.",
+          "Use the Raise A Catboy Index guide for more on reading your collection. An Index entry is something to check when you’re tracking Catboys you’ve found, not a trade-in value or a promise of a reward."
+        ]
+      },
+      {
+        "id": "troubleshooting-an-interaction-that-does-not-work",
+        "heading": "Troubleshooting an Interaction That Does Not Work",
+        "intro": "Start with the exact wording of the prompt. If it describes a purchase, treat it as a shop action rather than a trade-in. Before confirming anything that looks like an exchange, check whether the prompt tells you both what you would give up and what you would receive. If either side is unclear, back out rather than guessing.",
+        "paragraphs": [
+          "If you're trying to figure out what changed after a hatch, check the same collection screen before and after hatching one egg, if your server shows a tracker. Note whether the Catboy from the hatch appears as a new entry. A new entry shows a change in the collection, not that an exchange took place.",
+          "If you're investigating a crystal-shaped object, check its in-game label or prompt. Its shape alone doesn't tell you whether it's a shard or whether it has anything to do with unlocking an area. If the prompt actually names a shard, consult the Raise A Catboy Shards Guide instead of assuming the object can be traded."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What is the fastest way in Raise A Catboy?",
+        "answer": "The fastest confirmed progression route is to take an egg from the Catboys, bring it safely back to your café, and hatch it. If movement is slowing you down, use the Cat Wheel to build Speed before attempting another run. The available gameplay description does not establish a separate trade-in shortcut."
+      },
+      {
+        "question": "What do you need first in Raise A Catboy?",
+        "answer": "You need access to the egg-running loop and enough movement progress to handle the route you are attempting. The game description connects Speed with Cat Wheel training and says later areas have faster guards. Check the live area prompt for any requirement displayed in your session."
+      },
+      {
+        "question": "Why is it not working in Raise A Catboy?",
+        "answer": "A visual object or suspected resource does not confirm that an exchange exists. Read the action prompt shown by the game, compare your collection before and after a hatch when checking the Index, and consult the Shards guide if the interaction involves a crystal-shaped pickup. The published material does not establish universal trade requirements."
+      },
+      {
+        "question": "How long does it take in Raise A Catboy?",
+        "answer": "No fixed time for a trade-in action is established in the available gameplay information. The documented sequence depends on taking an egg, returning to the café, and hatching it. Your route can also be affected by Speed training and the faster guards found in later areas."
+      },
+      {
+        "question": "Is there a faster way later in Raise A Catboy?",
+        "answer": "Later progression can become more manageable with additional Speed from the Cat Wheel, especially because the game description says later areas contain faster guards. The available information does not confirm a trade-in shortcut or guaranteed exchange reward, so use the prompt in your current area to identify newly available actions."
+      }
+    ],
+    "relatedSlugs": [
+      "shard",
+      "catboys",
+      "items"
+    ],
+    "lastReviewed": "2026-12-06",
+    "parentSlug": null
+  },
+  {
+    "enabled": true,
+    "slug": "secrets",
+    "pageType": "guide",
+    "navLabel": "Secrets",
+    "title": "Secret Puzzles Raise A Catboy Guide (2026) – Locations",
+    "description": "Raise A Catboy secrets guide on Roblox: where to find each one, what you need first, step-by-step strategy and the rewards you get. Updated for Roblox players.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Secret Puzzles Raise A Catboy Guide: Locations, Requirements & Rewards",
+      "lead": "The available Raise A Catboy description does not identify any secret puzzles, locations, requirements, or completion rewards, so this guide cannot provide a verified puzzle list. It does confirm the standard egg run: take an egg from the Catboys, escape back to your café, and hatch it. Running on the Cat Wheel raises Speed, and later areas have faster guards. The sections below separate those confirmed mechanics from puzzle details the game description does not establish, and explain what to check in game before treating a puzzle, requirement, or reward as confirmed.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "use-the-in-game-prompt-to-check-a-suspected-puzzle",
+        "heading": "Use the In-Game Prompt to Check a Suspected Puzzle",
+        "intro": "The available game description does not confirm a secret-puzzle system or establish that puzzles have interaction prompts. If you encounter something that looks like a puzzle, treat the on-screen wording as a clue to check—not proof of a known puzzle or reward.",
+        "table": {
+          "caption": "Secret Puzzles Raise A Catboy at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Use the In-Game Prompt to Check a Suspected Puzzle",
+              "The available game description does not confirm a secret-puzzle system or establish that puzzles have interaction prompts."
+            ],
+            [
+              "The Confirmed Egg Run and Speed Mechanics",
+              "The confirmed Raise A Catboy sequence is straightforward: take an egg from the Catboys, bring it back to your café, and hatch it to collect a Catboy."
+            ],
+            [
+              "How to Judge a Claimed Secret Reward",
+              "Finding a rarer egg in a later area doesn't make it a puzzle reward."
+            ]
+          ]
+        },
+        "paragraphs": [
+          "Read any displayed requirement before interacting. Note the exact in-game location and wording, then make one change at a time so you can tell which action, if any, changes the prompt or produces a result. Avoid assuming that an object, area, or action is part of a puzzle simply because it looks unusual."
+        ],
+        "bullets": [
+          "Record the location as it appears in your session, rather than relying on an unverified location list.",
+          "Keep the displayed requirement separate from your interpretation of what it means.",
+          "After acting, check for a visible change or stated outcome. If none appears, do not treat a completion or reward as confirmed."
+        ]
+      },
+      {
+        "id": "the-confirmed-egg-run-and-speed-mechanics",
+        "heading": "The Confirmed Egg Run and Speed Mechanics",
+        "intro": "The confirmed Raise A Catboy sequence is straightforward: take an egg from the Catboys, bring it back to your café, and hatch it to collect a Catboy. The game description also says Catboys earn money every second. It does not establish this sequence as a secret puzzle or say that completing it unlocks one.",
+        "paragraphs": [
+          "Later areas have faster guards, and the description mentions rarer eggs and Catboys in new areas. It does not give exact routes or guaranteed ways to avoid guards, so check the area and its displayed requirements in your game rather than relying on an assumed path."
+        ],
+        "bullets": [
+          "Take an egg from the Catboys and escape back to your café before hatching it.",
+          "Run on the Cat Wheel to gain Speed; this is the confirmed training method described by the game.",
+          "Treat faster guards as a later-area challenge, not as evidence of a secret-puzzle requirement.",
+          "No specific Speed threshold or puzzle prerequisite is established here."
+        ]
+      },
+      {
+        "id": "how-to-judge-a-claimed-secret-reward",
+        "heading": "How to Judge a Claimed Secret Reward",
+        "intro": "Finding a rarer egg in a later area doesn't make it a puzzle reward. In Raise A Catboy, hatching eggs adds Catboys to your collection, and your Catboys earn money every second. The game description doesn't link either outcome to completing a secret puzzle.",
+        "paragraphs": [
+          "If a player says an activity awards an egg, look for the moment the egg was actually granted. A screenshot of the Catboy that hatched shows the hatch result, not how the player got the egg. The same distinction applies to cash: a higher balance after the activity doesn't tell you whether it paid out or whether your Catboys simply kept earning while you played."
+        ],
+        "bullets": [
+          "Check what you already had before finishing the activity, then note what changed immediately afterward.",
+          "If a completion message appears, check whether it names a reward or only says the activity is complete.",
+          "If you hatched an egg or collected something else at the same time, report what you received without attributing it to the activity unless the game makes that connection."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What should you prepare before exploring later areas?",
+        "answer": "Running on the Cat Wheel raises Speed, and the game description says later areas have faster guards. You can train before exploring and check the requirement shown in your game. The description does not identify a separate preparation requirement for secret puzzles."
+      },
+      {
+        "question": "How does the confirmed egg run work?",
+        "answer": "Take an egg from the Catboys, escape back to your café, and hatch it there to collect a Catboy. The public description does not provide a complete egg spawn map, exact controls, or a guaranteed route."
+      },
+      {
+        "question": "Does the game description confirm rewards for secret puzzles?",
+        "answer": "No secret-puzzle reward is named in the available game description. It says hatching eggs lets you collect Catboys and that Catboys earn money every second, but it does not say either benefit comes from completing a puzzle."
+      }
+    ],
+    "relatedSlugs": [
+      "eggs",
+      "index",
+      "speed-and-cat-wheel"
+    ],
+    "lastReviewed": "2026-12-06",
     "parentSlug": null
   }
 ]
